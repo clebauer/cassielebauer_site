@@ -1,3 +1,5 @@
+import SourceLink from "components/ui/SourceLink";
+import RichText from "features/resume/RichText";
 import "components/ui/FactList.css";
 import "./ResumeSection.css";
 
@@ -5,11 +7,14 @@ function Bullets({ items }) {
   return (
     <ul className="facts">
       {items.map((item, i) => {
-        const { label, text } = typeof item === "string" ? { text: item } : item;
+        const { label, text, links = [] } = typeof item === "string" ? { text: item } : item;
         return (
           <li key={label ?? text} style={{ "--bullet-color": `var(--color-${(i % 6) + 1})` }}>
             {label && <strong>{label}: </strong>}
-            {text}
+            <RichText text={text} />
+            {links.map((l) => (
+              <SourceLink key={l.href} label={l.label} href={l.href} accent={(i % 6) + 1} />
+            ))}
           </li>
         );
       })}
@@ -22,7 +27,7 @@ function Entry({ name, role, dates, bullets }) {
     <article className="resume-entry">
       <h3 className="entry-name">{name}</h3>
       {dates && <p className="entry-dates">{dates}</p>}
-      {role && <p className="entry-role">{role}</p>}
+      {role && <p className="entry-role"><RichText text={role} muted /></p>}
       {bullets && <Bullets items={bullets} />}
     </article>
   );

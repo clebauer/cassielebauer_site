@@ -145,6 +145,13 @@ const paths = {
   star: (
     <path d="M12 3.2 L14.4 9 L20.6 9.5 L15.8 13.5 L17.3 19.7 L12.1 16.4 L6.7 19.6 L8.3 13.4 L3.5 9.4 L9.7 9Z" />
   ),
+  // top-right pointing arrow: the default for links without their own icon
+  arrow: (
+    <>
+      <path d="M6.2 17.8 L17.2 6.8" />
+      <path d="M8.4 6.5 L17.4 6.3 L17.6 15.6" />
+    </>
+  ),
 };
 
 export default function Icon({ name }) {

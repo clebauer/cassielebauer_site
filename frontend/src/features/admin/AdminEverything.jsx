@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import data from "features/everything/data/everything.json";
 import Page from "components/ui/Page";
 import { SIDES, sideOf } from "features/everything/data/everything";
-import "./Admin.css";
+import "./AdminEverything.css";
 
 // Dev-only editor for everything.json. See the route note in App.
 const DEFAULT_IMAGE = "/images/everything/default.jpg";
@@ -77,8 +77,8 @@ const fromDraft = (d) => {
 };
 
 const dateText = ({ year, endYear, ongoing }) => {
-  if (ongoing) return year ? `${year} – present` : "ongoing";
-  if (endYear && endYear !== year) return `${year} – ${endYear}`;
+  if (ongoing) return year ? `${year} - present` : "ongoing";
+  if (endYear && endYear !== year) return `${year} - ${endYear}`;
   return year ? String(year) : "";
 };
 

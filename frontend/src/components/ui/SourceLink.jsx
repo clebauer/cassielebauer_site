@@ -6,7 +6,8 @@ export default function SourceLink({ label, icon, href, to, accent }) {
   const style = accent ? { "--bullet-color": `var(--color-${accent})` } : undefined;
   const content = (
     <>
-      {icon && <Icon name={icon} />}
+      {/* no icon given? use the top-right arrow */}
+      <Icon name={icon ?? "arrow"} />
       {label}
     </>
   );

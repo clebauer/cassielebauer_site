@@ -1,0 +1,434 @@
+{
+  "contact": {
+    "first": "cassie",
+    "last": "lebauer",
+    "links": [
+      {
+        "label": "email",
+        "href": "mailto:hello@cassielebauer.com"
+      },
+      {
+        "label": "website",
+        "href": "https://cassielebauer.com"
+      },
+      {
+        "label": "github",
+        "href": "https://github.com/clebauer"
+      },
+      {
+        "label": "linkedin",
+        "href": "https://www.linkedin.com/in/cassielebauer/"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "label": "I am:",
+      "tone": "who",
+      "squiggle": 6,
+      "text": "A full-stack software engineer who uses React, Python/FastAPI, and SQL to build tools and web apps with a strong focus on design and accessibility."
+    },
+    {
+      "label": "I'm looking for:",
+      "tone": "want",
+      "squiggle": 2,
+      "text": "A front-end or full-stack role on a small, product-minded team where I can own features end to end and help the team grow."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Skills",
+      "items": [
+        {
+          "label": "Front End",
+          "text": "React, JavaScript, TypeScript, HTML/CSS"
+        },
+        {
+          "label": "Backend",
+          "text": "Python, FastAPI, Flask, Django, SQL, Snowflake",
+          "show": [
+            "fullstack",
+            "backend"
+          ]
+        },
+        {
+          "label": "Data & Automation",
+          "text": "Power BI, Tableau, Power Automate, Jira API",
+          "show": [
+            "backend"
+          ]
+        },
+        {
+          "label": "Languages",
+          "text": "English, ASL, Spanish"
+        },
+        {
+          "label": "Design",
+          "text": "Figma, Photoshop, Adobe Creative Cloud",
+          "show": [
+            "fullstack",
+            "frontend"
+          ]
+        },
+        {
+          "label": "Tools",
+          "text": "Git, Jira, Notion, Google Workspace, SharePoint"
+        },
+        {
+          "label": "Also",
+          "text": "R, Java, C++, AWS (EC2, RDS, VPC), GitHub, GitLab, Trello, Asana, WordPress",
+          "show": []
+        }
+      ]
+    },
+    {
+      "title": "Work Experience",
+      "entries": [
+        {
+          "name": "Centene",
+          "role": "Senior Application Development Engineer (Full-Stack Web Dev)",
+          "dates": "Nov 2023 - Present",
+          "bullets": [
+            "Building and owning internal web apps end to end in React, FastAPI, and SQL, from first idea through launch.",
+            {
+              "text": "Sole developer of Centene’s Provider Data Reconciliation app that compares data sources against the member-facing directory to flag providers who are missing, outdated, or mismatched, including weekly + overall recon dashboards and a QC ticket tracker.",
+              "show": [
+                "fullstack",
+                "backend"
+              ]
+            },
+            "Built a health plan audit summary report generator that optimized data-to-delivery time from 4 hours to under 30 seconds per state.",
+            "Rebuilt Sherlock, a roster-comparison tool used across 15 states, from a 15,000-line Tkinter script into a React/FastAPI/SQL app, cutting 6 to 8 hour manual roster processes to minutes (90% faster).",
+            {
+              "text": "Rewrote the project's SQL stored procedures and built its custom ETLs for Provider Data Reconciliation.",
+              "show": [
+                "backend"
+              ]
+            },
+            {
+              "text": "Built the reconciliation app's user side (data freshness tracker, weekly and overall recon dashboards, feedback submission) and admin side (usage stats, user management, QC ticket tracking).",
+              "show": [
+                "backend"
+              ]
+            },
+            {
+              "text": "Compared practitioner and provider records across Portico, Xcelys, vendor, RTR Snowflake, and MSTR to surface missing records and field-level mismatches.",
+              "show": []
+            },
+            {
+              "text": "Replaced the Master Tracker Excel sheet with an interactive app: change requests submitted in-app, admin review and send-back, role levels, record locking, and a changelog. It replaced a 24-48 hour, ticket-based process and keeps every review on record in the database.",
+              "show": [
+                "frontend",
+                "backend"
+              ]
+            },
+            {
+              "text": "Designed and built a new web tool to replace the existing prospect data tools.",
+              "show": [
+                "frontend"
+              ]
+            },
+            {
+              "text": "Created an uptime tracker that monitors key database tables, ETLs, and Power BI dashboards.",
+              "show": [
+                "backend"
+              ]
+            },
+            {
+              "text": "Joined as the team's sole web app developer, taking over Sherlock when its original author moved up.",
+              "show": []
+            },
+            {
+              "text": "Built a Power Automate flow that syncs new and updated Jira tickets into a SharePoint list for my team's scrum standup, and helped set up a cleaner wiki and better Jira hygiene.",
+              "show": [
+                "backend"
+              ]
+            },
+            {
+              "text": "Built a Power BI dashboard that tracks VEDA record cleanliness over 30-60 day windows, replacing a manual reconciliation.",
+              "show": []
+            },
+            {
+              "text": "Co-ran a multi-day GitLab training and onboarded a team of 15+ people onto GitLab.",
+              "show": []
+            },
+            {
+              "text": "Converted legacy SAS programs to SQL.",
+              "show": [
+                "backend"
+              ]
+            },
+            {
+              "text": "Documented the comparison and normalization rules for the reconciliation dashboard, and troubleshot joins and data-refresh dependencies.",
+              "show": []
+            },
+            {
+              "text": "Refined provider-name normalization in the reconciliation logic (one mismatch rate fell from about 63% to 38%) and found better source fields for specialty comparisons.",
+              "show": []
+            }
+          ]
+        },
+        {
+          "name": "Indeed",
+          "role": "Research Engineer II + Accessibility Developer + BI Analyst I + II",
+          "dates": "Aug 2016 - Mar 2023",
+          "bullets": [
+            {
+              "text": "Produced a Python reporting app for the Finance team that processed thousands of advertisers in under 5 minutes, which resulted in a 95%-cut in quarterly run time.",
+              "show": [
+                "fullstack",
+                "backend"
+              ]
+            },
+            "Created a Flask & React self-evaluation generation app that reduced quarterly-review data compilation from 3 days to 30 minutes.",
+            {
+              "text": "Co-led an Accessibility Scorecard initiative across 10 departments, and supported the Social Impact platform team with React development and A/B testing.",
+              "show": [
+                "fullstack",
+                "frontend"
+              ]
+            },
+            {
+              "text": "Built accessible Flask web apps, interactive Jupyter workbooks, and Tableau dashboards for the ESG, Social Impact, and Product Inclusion teams.",
+              "show": [
+                "fullstack",
+                "frontend"
+              ]
+            },
+            {
+              "text": "Engineered a Python reporting program for Finance that covered thousands of advertiser IDs in 5 minutes per run, a 99.8% cut in quarterly run time.",
+              "show": [
+                "backend"
+              ]
+            },
+            {
+              "text": "Ran the accessibility team's Jira project, ticket dashboard, and triage, cutting average ticket response time from 15 days to under 72 hours.",
+              "show": [
+                "backend"
+              ]
+            },
+            {
+              "text": "Built a Tableau dashboard for monitoring Snowflake tables that was used 1,000+ times in its first month and surfaced a previously undetected data-flow issue.",
+              "show": [
+                "backend"
+              ]
+            },
+            {
+              "text": "Built a Jira progress dashboard that, as of 2023, over 90% of the BI team used to track tickets.",
+              "show": [
+                "backend"
+              ]
+            },
+            {
+              "text": "Built an NLP-powered tool that used Jira ticket analysis to cut down on duplicated work.",
+              "show": [
+                "backend"
+              ]
+            },
+            {
+              "text": "Joined a three-person BI team and helped grow it, then moved into research engineering on the accessibility team.",
+              "show": []
+            },
+            {
+              "text": "Ran weekly open work sessions for the accessibility team.",
+              "show": []
+            },
+            {
+              "text": "Taught myself React and AWS (Django, EC2, RDS, VPC) with a mentor, then cleared tech-debt tickets on the Partnerships team's backlog independently.",
+              "show": []
+            },
+            {
+              "text": "Mentored colleagues on Jira Kanbans and shared best practices, which helped another team build its own Jira process and dashboard.",
+              "show": []
+            },
+            {
+              "text": "Created and presented internal trainings on tools and efficiency, including Hack and Slash Gmail, Asana 101, Implement Wiki Alerts, and the BI Informs series.",
+              "show": []
+            },
+            {
+              "text": "Conducted 40+ virtual, technical, and on-site interviews for BI analysts and developers.",
+              "show": []
+            },
+            {
+              "text": "Won multiple Indeed Hackathon awards (2016-2023).",
+              "show": []
+            },
+            {
+              "text": "Attended Disability:IN (4x), Lesbians Who Tech (5x), JupyterCon (1x), and Indeed Hackathons (11x).",
+              "show": []
+            }
+          ]
+        },
+        {
+          "name": "NJIT Cybersecurity Research Center",
+          "role": "Cryptography Research Assistant",
+          "dates": "Sep 2015 - Aug 2016",
+          "bullets": [
+            "Helped build a publicly available fully homomorphic crypto-library and circuit simulator in Python (with additional work in C++).",
+            {
+              "text": "Wrote a confidential programming language from scratch in C++, with detailed documentation.",
+              "show": []
+            },
+            {
+              "text": "Planned and prioritized work to meet release commitments.",
+              "show": []
+            }
+          ]
+        },
+        {
+          "name": "S&A Technologies",
+          "role": "Big Data Engineer",
+          "dates": "Nov 2014 - Aug 2016",
+          "bullets": [
+            "Collaborated closely with startup leaders to promote growth and overcome challenges through proactive problem-solving and clear communication.",
+            "Implemented database management, analytical procedures, and tool design to help predict biomarkers for lung cancer and heart transplant rejection from ionic breath data. The product had a 70% success rate for cancer identification and led to multiple co-authorships on published papers.",
+            {
+              "text": "Built and maintained a 1,000,000-row database in R and SQL to find discrepancies and correlations across sites, patients, and compounds.",
+              "show": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Portfolio",
+      "items": [
+        {
+          "label": "GitHub",
+          "links": [
+            {
+              "label": "github.com/clebauer",
+              "href": "https://github.com/clebauer"
+            }
+          ]
+        },
+        {
+          "label": "My Site",
+          "links": [
+            {
+              "label": "cassielebauer.com",
+              "href": "https://cassielebauer.com"
+            }
+          ]
+        },
+        {
+          "label": "AlterKNITive",
+          "links": [
+            {
+              "label": "alterknitive.org",
+              "href": "https://alterknitive.org"
+            }
+          ]
+        },
+        {
+          "label": "Publications",
+          "links": [
+            {
+              "label": "ResearchGate",
+              "href": "https://www.researchgate.net/scientific-contributions/Cassie-Lebauer-2090529942"
+            }
+          ]
+        },
+        {
+          "label": "This site",
+          "text": "A hand-built React + Vite portfolio with accessible navigation, a responsive layout, and a growing set of mini apps.",
+          "links": [
+            {
+              "label": "cassielebauer.com",
+              "href": "https://cassielebauer.com"
+            }
+          ],
+          "show": [
+            "frontend"
+          ]
+        },
+        {
+          "label": "Sherlock",
+          "text": "A data automation platform built with FastAPI and React.",
+          "show": [
+            "backend"
+          ]
+        },
+        {
+          "label": "A&A Automation",
+          "text": "Internal workflow tools for reporting and data checks.",
+          "show": [
+            "backend"
+          ]
+        },
+        {
+          "label": "Rainbow Heartistry",
+          "text": "A community creative collaboration hub.",
+          "show": [
+            "frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "entries": [
+        {
+          "name": "New Jersey Institute of Technology",
+          "role": "M.S. in Computer Science (Cryptography and Data Analytics)"
+        },
+        {
+          "name": "SUNY Potsdam",
+          "role": "B.A. in Mathematics (Business Administration)",
+          "bullets": [
+            {
+              "text": "President of the Pi Mu Epsilon mathematics honor society; Student Affairs Division of Excellence Award and Susan Portugal Mathematics and Business Award (2012).",
+              "show": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Leadership",
+      "entries": [
+        {
+          "name": "Deaf Awareness Group, Ability EIG (Centene)",
+          "role": "Cochair",
+          "dates": "2026 - Present",
+          "bullets": [
+            "Taught company-wide ASL classes to 150+ attendees per session.",
+            "Organized a speaker event with [Dickie Hearts](https://www.instagram.com/dickiehearts/) for the Ability EIG, including two interpreters, for 200+ attendees."
+          ]
+        },
+        {
+          "name": "NJGSO",
+          "role": "Section Leader, Low Brass (member since 2024)",
+          "dates": "2025 - Present",
+          "bullets": [
+            "Arranged a musical piece for the group, performed at Ridgewood LibraryCon in 2025."
+          ]
+        },
+        {
+          "name": "AlterKNITive",
+          "role": "Founder and Colead",
+          "dates": "2023 - Present",
+          "bullets": [
+            "Fiber arts community of 600 members that has hosted over 100 events."
+          ]
+        },
+        {
+          "name": "Access Indeed",
+          "role": "Cofounder",
+          "dates": "2017 - 2020",
+          "bullets": [
+            "Group grew to 1000+ members in 3 years.",
+            "Americas Regional Cochair of Indeed's accessibility employee group.",
+            "Pushed inclusion at the executive level: content warnings in senior leadership emails, real-time captioning for leadership Q&As, and a faster launch of the Global Product Advisory Council."
+          ]
+        },
+        {
+          "name": "iPride NYC",
+          "role": "Site Lead",
+          "dates": "Jan 2017 - Jan 2018",
+          "show": []
+        }
+      ]
+    }
+  ]
+}

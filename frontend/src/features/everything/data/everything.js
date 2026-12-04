@@ -4,7 +4,7 @@
 //
 // dates on each item:
 //   year: start year. endYear: optional, for ranges.
-//   ongoing: true if it's still going ("2023 – present").
+//   ongoing: true if it's still going ("2023 - present").
 //   Leave all three off if you don't know the date.
 //
 // tags: the FIRST tag is the item's main topic; extra tags make it show up

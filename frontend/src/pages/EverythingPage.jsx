@@ -140,8 +140,9 @@ export default function Everything() {
   return (
     <Page title="everything">
       <p className="intro">
-        Things I'm proud of, including the ones that aren't on a resume.
+        Things I'm proud of, including the ones that aren't on a resume. (also, the bubbles next to the titles are links, check 'em out!)
       </p>
+
 
       <div className="tabs" role="tablist" aria-label="Show">
         {TABS.map((t) => (

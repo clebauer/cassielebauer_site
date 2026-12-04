@@ -2,6 +2,7 @@ import { Fragment, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
 import { resume, forView, contact, isView, VIEWS, DEFAULT_VIEW } from "features/resume/resume";
 import ResumeIntro from "features/resume/ResumeIntro";
+import RichText from "features/resume/RichText";
 import "./ResumePrint.css";
 
 // the clean, one-column resume. it's what scripts/make-resume-pdf.mjs prints to
@@ -14,11 +15,17 @@ function Lines({ list }) {
   return (
     <ul>
       {list.map((raw, i) => {
-        const { label, text } = asObject(raw);
+        const { label, text, links = [] } = asObject(raw);
         return (
           <li key={i}>
             {label && <strong>{label}: </strong>}
-            {text}
+            <RichText text={text} />
+            {links.map((l) => (
+              <Fragment key={l.href}>
+                {" "}
+                <a href={l.href}>{l.label}</a>
+              </Fragment>
+            ))}
           </li>
         );
       })}
@@ -75,7 +82,7 @@ export default function ResumePrint() {
                       <h3>{e.name}</h3>
                       {e.dates && <span>{e.dates}</span>}
                     </div>
-                    {e.role && <p className="rp-role">{e.role}</p>}
+                    {e.role && <p className="rp-role"><RichText text={e.role} muted /></p>}
                     {e.bullets && <Lines list={e.bullets} />}
                   </div>
                 ))

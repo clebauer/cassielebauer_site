@@ -1,6 +1,10 @@
 import { VIEWS } from "features/resume/resume";
 import "./ResumeActions.css";
 
+// the download button always gives the one static pdf in public/cassie-lebauer-resume.pdf.
+// it has nothing to do with the resume content on the page: replace that file to update it.
+const PDF = "/cassie-lebauer-resume.pdf";
+
 export default function ResumeActions({ view, onPick, showPicker = true }) {
   const current = VIEWS.find((v) => v.id === view);
 
@@ -22,16 +26,9 @@ export default function ResumeActions({ view, onPick, showPicker = true }) {
         </div>
       )}
 
-      {current?.pdf && (
-        <a
-          className="resume-action resume-download"
-          href={`/cassie-lebauer-resume-${view}.pdf`}
-          download
-        >
-          download pdf
-          <span className="visually-hidden"> ({current.label} version)</span>
-        </a>
-      )}
+      <a className="resume-action resume-download" href={PDF} download>
+        download pdf
+      </a>
 
       {/* announces the change for screen readers */}
       {showPicker && (

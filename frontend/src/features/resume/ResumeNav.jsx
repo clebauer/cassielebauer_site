@@ -27,9 +27,13 @@ export default function ResumeNav({ sections }) {
 
     // on phones the site header is sticky too, so this sits just under it,
     // and jumping to a section leaves room for both
+    // on desktop the page-content panel scrolls, and "sticky" stops at the inside of its padding,
+    // which leaves a strip where the text scrolls past above the bar. pull the bar up by that padding.
     const place = () => {
       const stick = phone.matches && siteTop ? siteTop.offsetHeight : 0;
-      nav.style.setProperty("--stick-top", `${stick}px`);
+      const sc = scroller(nav);
+      const pad = sc && sc !== document.scrollingElement ? parseFloat(getComputedStyle(sc).paddingTop) || 0 : 0;
+      nav.style.setProperty("--stick-top", `${stick - pad}px`);
       root.style.setProperty("--resume-scroll-offset", `${stick + nav.offsetHeight + 8}px`);
     };
 

@@ -533,7 +533,7 @@
 }
 
 .admin-more[open] summary::before {
-  content: "– ";
+  content: "- ";
 }
 
 .admin-more[open] summary {

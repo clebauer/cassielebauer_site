@@ -1,10 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import path from 'path'
-import everythingEditor from "./vite-plugin-everything-editor";
+import everythingEditor from "./vite-plugin-everything-editor"
+import adminFiles from "./vite-plugin-admin.js"
 
 export default defineConfig({
-  plugins: [react(), everythingEditor()],
+  plugins: [react(), everythingEditor(), adminFiles()],
   resolve: {
     alias: {
       pages: path.resolve(__dirname, 'src/pages'),

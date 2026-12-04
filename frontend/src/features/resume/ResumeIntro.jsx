@@ -1,4 +1,5 @@
 import { summary } from "features/resume/resume";
+import RichText from "features/resume/RichText";
 import "./ResumeIntro.css";
 
 export default function ResumeIntro() {
@@ -12,7 +13,7 @@ export default function ResumeIntro() {
           >
             {label}
           </h2>
-          <p>{text}</p>
+          <p><RichText text={text} /></p>
         </div>
       ))}
     </section>

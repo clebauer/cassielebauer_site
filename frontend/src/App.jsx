@@ -15,10 +15,17 @@ import MiniApps from 'pages/MiniAppsPage'
 import ResumePrint from 'features/resume/ResumePrint'
 import './App.css'
 
-// dev-only editor: in the production build this is null and the code is left out
-const EverythingAdmin = import.meta.env.DEV
-  ? lazy(() => import('features/everything/Admin'))
-  : null
+// dev-only admin pages: in the production build these are null and the code is left out
+const adminPage = (loader) => (import.meta.env.DEV ? lazy(loader) : null)
+const AdminHub = adminPage(() => import('features/admin/AdminHub'))
+const EverythingAdmin = adminPage(() => import('features/admin/AdminEverything'))
+const ResumeAdmin = adminPage(() => import('features/admin/AdminResume'))
+
+const adminRoutes = [
+  { path: '/admin', Component: AdminHub },
+  { path: '/admin/everything', Component: EverythingAdmin },
+  { path: '/admin/resume', Component: ResumeAdmin },
+]
 
 const routes = [
   { path: '/', component: <Home />, name: 'Home' },
@@ -74,15 +81,18 @@ function App() {
             ))}
             <Route path="/miniapps/:slug" element={<MiniAppPage />} />
             <Route path="*" element={<Page title="not found"><p>that page doesn't exist. <Link to="/">back home</Link></p></Page>} />
-            {EverythingAdmin && (
-              <Route
-                path="/admin/everything"
-                element={
-                  <Suspense fallback={null}>
-                    <EverythingAdmin />
-                  </Suspense>
-                }
-              />
+            {adminRoutes.map(({ path, Component }) =>
+              Component && (
+                <Route
+                  key={path}
+                  path={path}
+                  element={
+                    <Suspense fallback={null}>
+                      <Component />
+                    </Suspense>
+                  }
+                />
+              )
             )}
           </Routes>
         </main>
