@@ -77,8 +77,8 @@
   .home-photo {
     position: static;
     float: right;
-    width: var(--photo-width); /* same width as before; goes 110px to 190px */
-    height: auto;              /* desktop stretches it with top/bottom, so reset that */
+    width: var(--photo-width);
+    height: auto;
     margin: var(--space-sm) var(--space-10) var(--space-sm) var(--space-md);
     border-radius: 0.75rem;
     rotate: 4deg;

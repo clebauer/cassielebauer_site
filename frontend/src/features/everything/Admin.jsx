@@ -5,7 +5,6 @@ import { SIDES, sideOf } from "features/everything/data/everything";
 import "./Admin.css";
 
 // Dev-only editor for everything.json. See the route note in App.
-
 const DEFAULT_IMAGE = "/images/everything/default.jpg";
 const STAR_PATH =
   "M12 3.2 L14.4 9 L20.6 9.5 L15.8 13.5 L17.3 19.7 L12.1 16.4 L6.7 19.6 L8.3 13.4 L3.5 9.4 L9.7 9Z";

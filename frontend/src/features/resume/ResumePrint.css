@@ -1,0 +1,186 @@
+/* ---------- the resume itself (screen preview + print) ---------- */
+
+/* the site lowercases everything; the resume is written in normal capitalization */
+.rp,
+.rp * {
+  text-transform: none;
+}
+
+.rp {
+  max-width: 8.5in;
+  margin: 0 auto;
+  color: #000;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* ---- name + links ---- */
+.rp-head {
+  margin: 0 0 var(--space-12);
+  text-align: center;
+}
+
+/* a clean reset: no box, no padding, nothing inherited from elsewhere */
+.rp .rp-head h1 {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  text-transform: lowercase; /* the name stays lowercase */
+}
+
+.rp-first {
+  color: #5b2a86; /* deep purple, 9.9:1 on white */
+}
+
+.rp-last {
+  color: #a8195a; /* deep pink, 7.1:1 on white */
+}
+
+.rp-links {
+  margin: var(--space-xs) 0 0;
+  font-size: 0.85rem;
+}
+
+.rp-links a {
+  color: #000;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ---- who am i / looking for, side by side ---- */
+.rp .resume-intro {
+  margin: 0 0 var(--space-xs);
+  gap: var(--space-12);
+}
+
+.rp .callout {
+  padding: var(--space-sm) var(--space-12);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact; /* keep the gradients in the pdf */
+}
+
+.rp .callout .callout-label {
+  margin: 0 0 var(--space-xs);
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+/* ---- sections ---- */
+.rp-section {
+  margin-top: var(--space-md);
+  break-inside: auto;
+}
+
+.rp-section h2 {
+  margin: 0 0 var(--space-xs);
+  padding: 0 0 2px;
+  text-align: left;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #000;
+}
+
+.rp-entry {
+  margin-top: var(--space-sm);
+  break-inside: avoid;
+}
+
+.rp-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-md);
+}
+
+.rp-row h3 {
+  font-size: 0.9rem;
+}
+
+.rp-role {
+  font-style: italic;
+}
+
+.rp ul {
+  margin: var(--space-xs) 0 0 1.1rem;
+  padding: 0;
+}
+
+.rp li + li {
+  margin-top: 2px;
+}
+
+.rp-print {
+  display: block;
+  margin: 0 auto var(--space-md);
+}
+
+/* ---------- print: strip the site chrome, give the page back to the browser ----------
+   the `body` prefix keeps these ahead of App.css, which loads later and would
+   otherwise win (that's what left a card shadow at the bottom of the last page). */
+@page {
+  size: letter;
+  margin: 0.5in;
+}
+
+@media print {
+  html,
+  body {
+    height: auto;
+    overflow: visible;
+    background: #fff;
+  }
+
+  body #root {
+    display: block;
+    height: auto;
+    max-width: none;
+    padding: 0;
+  }
+
+  body .site-top,
+  body .app-layout > .sidebar,
+  body .skip-link,
+  body .no-print {
+    display: none !important;
+  }
+
+  body .app-layout,
+  body .app-main,
+  body .panel,
+  body .page-content {
+    display: block;
+    height: auto;
+    overflow: visible;
+    padding: 0;
+    box-shadow: none;
+    border-radius: 0;
+    background: #fff;
+  }
+
+  .rp {
+    font-size: 9.5pt;
+    max-width: none;
+  }
+
+  .rp .rp-head h1 {
+    font-size: 21pt;
+  }
+
+  .rp-links {
+    font-size: 9.5pt;
+  }
+
+  .rp .callout {
+    font-size: 9pt;
+  }
+}

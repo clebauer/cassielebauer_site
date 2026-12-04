@@ -136,6 +136,28 @@
       ]
     },
     {
+      "title": "audio engineer for podcast intro",
+      "blurb": "demarest public library's podcast intro? all my audio engineering work. (and go to 22:00 to hear the praise sent my way!!!)",
+      "year": 2026,
+      "tags": [
+        "tech",
+        "creative"
+      ],
+      "side": "professional",
+      "starred": false,
+      "reviewed": true,
+      "image": {
+        "src": "/images/everything/default.jpg",
+        "alt": ""
+      },
+      "links": [
+        {
+          "label": "apple podcast",
+          "url": "https://podcasts.apple.com/us/podcast/stack-chats-teaser-with-special-guests-jose-d-cruz/id1871005788?i=1000746121798"
+        }
+      ]
+    },
+    {
       "title": "Co-author, breath biomarkers of lung cancer",
       "blurb": "Blinded validation of breath biomarkers of lung cancer, a potential ancillary to chest CT screening. PLOS ONE.",
       "year": 2015,

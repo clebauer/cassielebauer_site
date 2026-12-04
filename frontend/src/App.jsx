@@ -12,6 +12,7 @@ import Everything from 'pages/EverythingPage'
 import MiniAppPage from 'pages/MiniAppPage'
 import MiniApps from 'pages/MiniAppsPage'
 
+import ResumePrint from 'features/resume/ResumePrint'
 import './App.css'
 
 // dev-only editor: in the production build this is null and the code is left out
@@ -24,6 +25,7 @@ const routes = [
   { path: '/resume', component: <Resume />, name: 'Resume' },
   { path: '/everything', component: <Everything />, name: 'Everything' },
   { path: '/miniapps', component: <MiniApps />, name: 'MiniApps' },
+  { path: '/resume/print', component: <ResumePrint />, name: 'ResumePrint' }
 ]
 
 // moves focus to the page heading on route change and sets the tab title

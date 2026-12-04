@@ -1,0 +1,49 @@
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin: var(--space-12) 0 var(--space-md);
+}
+
+.resume-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 2px var(--space-md);
+  border: var(--border-thick) solid var(--color-5);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--font-size-sm);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.resume-action:hover {
+  background: color-mix(in srgb, var(--color-5) 25%, white);
+}
+
+/* "show everything" when it's on */
+.resume-action[aria-pressed="true"] {
+  background: var(--color-5);
+  border-color: var(--text);
+  font-weight: 700;
+}
+
+.resume-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.resume-download {
+  margin-left: auto;
+  border-color: var(--text);
+}
+
+@media (max-width: 700px) {
+  .resume-download {
+    margin-left: 0;
+  }
+}

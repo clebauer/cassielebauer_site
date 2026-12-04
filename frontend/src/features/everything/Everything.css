@@ -208,7 +208,7 @@
   min-height: 24px;
 }
 
-/* ---------- the small tags on each entry (click one to filter) ---------- */
+/* ---------- the small tags on each entry ---------- */
 .entry-tags {
   display: flex;
   flex-wrap: wrap;

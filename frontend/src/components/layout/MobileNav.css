@@ -4,7 +4,6 @@
 }
 
 @media (max-width: 768px) {
-  /* sits inside .site-top (see Header.css), which is what sticks to the top */
   .mobile-nav {
     display: block;
     min-width: 0;
