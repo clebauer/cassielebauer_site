@@ -36,22 +36,38 @@
 .heart-badge {
   position: absolute;
   left: 50%;
-  bottom: -16px;
+  bottom: -18px;
   translate: -50% 0;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  min-height: 32px;
-  padding: 2px var(--space-md) 2px var(--space-12);
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
   border: var(--border-thick) solid var(--color-1);
-  border-radius: var(--radius-pill);
+  border-radius: 50%;
   background: var(--surface);
   color: var(--text);
   font: inherit;
-  font-size: var(--font-size-sm);
   cursor: pointer;
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
-  white-space: nowrap;
+}
+
+/* the little notification-style number */
+.heart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  background: var(--text);
+  color: var(--surface);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
 }
 
 .heart-badge svg {

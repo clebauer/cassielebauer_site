@@ -25,6 +25,7 @@ export default function PhotoHeart({ src, alt }) {
     }
   });
   const last = useRef({ t: 0, x: 0, y: 0 });
+  const pending = useRef(false);
 
   useEffect(() => {
     fetch("/api/hearts")
@@ -46,20 +47,25 @@ export default function PhotoHeart({ src, alt }) {
     ]);
 
   async function send(x, y) {
-    if (sent) return; // one heart per person
+    if (sent || pending.current) return; // one heart per person
+    pending.current = true;
     pop(x, y);
-    setSent(true);
-    try {
-      localStorage.setItem(SENT_KEY, "1");
-    } catch {
-      /* private mode: fine, it just won't remember */
-    }
-    setNote("thanks for the heart!");
     try {
       const res = await fetch("/api/hearts", { method: "POST" });
-      if (res.ok) setCount((await res.json()).count);
+      if (!res.ok) throw new Error("not saved");
+      const data = await res.json();
+      setCount(data.count);
+      setSent(true);
+      setNote("thanks for the heart!");
+      try {
+        localStorage.setItem(SENT_KEY, "1"); // only remembered once the server has it
+      } catch {
+        /* private mode: fine, it just won't remember */
+      }
     } catch {
-      /* no api (or offline): the heart already played, nothing to count */
+      /* the heart still floated; it just wasn't counted, so they can try again later */
+    } finally {
+      pending.current = false;
     }
   }
 
@@ -101,7 +107,11 @@ export default function PhotoHeart({ src, alt }) {
         title={sent ? "you sent a heart" : "double-click the photo, or press this, to send a heart"}
       >
         <Icon name="heart" />
-        {count !== null && <span>{count.toLocaleString()}</span>}
+        {count !== null && count > 0 && (
+          <span className="heart-count" aria-hidden="true">
+            {count > 999 ? "999+" : count}
+          </span>
+        )}
         <span className="visually-hidden">
           {" "}
           {sent ? "you sent a heart" : "send a heart"}{count !== null ? `. ${count} people have so far` : ""}
