@@ -54,35 +54,10 @@
   padding-right: calc(var(--photo-width) + 1.5rem);
 }
 
-.home-photo {
-  position: absolute;
-  right: 1rem;
-  top: 15px;
-  bottom: 0;
-  width: var(--photo-width);
-  rotate: 4deg;
-  border-radius: 0.75rem;
-  box-shadow: 0 8px 24px rgb(0 0 0 / 0.15);
-}
-
-.home-photo + .facts-section {
-  margin-top: 0;
-}
-
 @media (max-width: 1000px) {
   .home {
     padding-right: 0;
   }
 
-  .home-photo {
-    position: static;
-    float: right;
-    width: var(--photo-width);
-    height: auto;
-    margin: var(--space-sm) var(--space-10) var(--space-sm) var(--space-md);
-    border-radius: 0.75rem;
-    rotate: 4deg;
-    box-shadow: 0 8px 24px rgb(0 0 0 / 0.15);
-  }
 }
 
