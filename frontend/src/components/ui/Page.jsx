@@ -1,7 +1,8 @@
 import { Fragment, useEffect } from "react";
 import { Link } from "react-router-dom";
 
-export default function Page({ title, parents = [], children }) {
+// actions: optional buttons/links shown at the right end of the title bar
+export default function Page({ title, parents = [], actions, children }) {
   useEffect(() => {
       document.title = `${title} · cassie`;
   }, [title]);
@@ -20,6 +21,11 @@ export default function Page({ title, parents = [], children }) {
           </nav>
         )}
         <h1>{title}</h1>
+        {actions && (
+          <div className="col-title-actions" style={{ marginLeft: "auto", alignSelf: "center" }}>
+            {actions}
+          </div>
+        )}
       </div>
       <div className="page-content">
         {children}

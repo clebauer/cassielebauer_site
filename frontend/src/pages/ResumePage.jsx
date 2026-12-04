@@ -3,6 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import Page from "components/ui/Page";
 import ResumeIntro from "features/resume/ResumeIntro";
 import ResumeActions from "features/resume/ResumeActions";
+import ResumeDownload from "features/resume/ResumeDownload";
 import ResumeNav from "features/resume/ResumeNav";
 import ResumeSection from "features/resume/ResumeSection";
 import { resume, forView, isView, DEFAULT_VIEW } from "features/resume/resume";
@@ -30,7 +31,7 @@ export default function Resume() {
   const pick = (id) => setParams(id === DEFAULT_VIEW ? {} : { view: id }, { replace: true });
 
   return (
-    <Page title="resume">
+    <Page title="resume" actions={<ResumeDownload />}>
       <ResumeIntro />
       <ResumeActions view={view} onPick={pick} showPicker={SHOW_FOCUS_PICKER} />
       <ResumeNav sections={navItems} />
