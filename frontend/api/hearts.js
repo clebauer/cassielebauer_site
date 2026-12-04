@@ -6,7 +6,8 @@
 //   HEART_SALT    any long random string; mixed in before the visitor's address is hashed
 //
 // privacy: the visitor's ip is never stored. only a salted hash of it, for at most a day,
-// just to stop one person from adding hearts over and over.
+// just to stop one person from adding hearts over and over. heart_places keeps only
+// running totals per place (e.g. US / NJ / Passaic: 3), with no times and nothing per person.
 
 import { neon } from "@neondatabase/serverless";
 import { createHash } from "node:crypto";
@@ -56,7 +57,22 @@ export default async function handler(req, res) {
         return res.status(200).json({ count: await current(), counted: false });
       }
 
+      // rough place only (country / region / city, from Vercel's request headers); never the ip
+      const place = (name) => {
+        try {
+          return decodeURIComponent(String(req.headers[name] ?? "")).slice(0, 80) || "unknown";
+        } catch {
+          return "unknown";
+        }
+      };
+      const country = place("x-vercel-ip-country");
+      const region = place("x-vercel-ip-country-region");
+      const city = place("x-vercel-ip-city");
+
       await sql`insert into heart_hits (visitor) values (${visitor})`;
+      await sql`
+        insert into heart_places (country, region, city, count) values (${country}, ${region}, ${city}, 1)
+        on conflict (country, region, city) do update set count = heart_places.count + 1`;
       const [row] = await sql`update site_hearts set count = count + 1 where id = 1 returning count`;
       return res.status(200).json({ count: Number(row.count), counted: true });
     }

@@ -7,7 +7,7 @@ import "./PhotoHeart.css";
 // does the same thing from the keyboard, and shows how many people have sent one.
 // the count comes from /api/hearts (see api/hearts.js); without it, the hearts still float.
 
-const SENT_KEY = "cassie-heart-sent-new"; // one heart per visitor, remembered in their browser
+const SENT_KEY = "cassie-heart-sent-loggable"; // one heart per visitor, remembered in their browser
 const DOUBLE_MS = 400;
 const DOUBLE_PX = 40;
 
