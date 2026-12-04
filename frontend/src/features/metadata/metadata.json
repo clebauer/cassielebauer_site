@@ -1,0 +1,79 @@
+{
+  "updated": "Dec 4, 2026",
+  "note": "self-rated out of 10. these are vibes, not certifications.",
+  "groups": [
+    {
+      "id": "music",
+      "title": "Music",
+      "label": "Instruments",
+      "items": [
+        { "name": "Euphonium", "level": 9 },
+        { "name": "Trombone", "level": 9 },
+        { "name": "Guitar", "level": 7 },
+        { "name": "Piano", "level": 6 },
+        { "name": "Ukulele", "level": 5 },
+        { "name": "Flute", "level": 4 },
+        { "name": "Violin", "level": 2 }
+      ]
+    },
+    {
+      "id": "art",
+      "title": "Art",
+      "label": "Craft skills",
+      "items": [
+        { "name": "Knitting", "level": 9 },
+        { "name": "Crocheting", "level": 9 },
+        { "name": "Cross stitch", "level": 8 },
+        { "name": "Polymer clay", "level": 8 },
+        { "name": "Drawing", "level": 7 },
+        { "name": "Painting: ashes / charcoal dust", "level": 6 },
+        { "name": "Painting: watercolor", "level": 5 },
+        { "name": "Painting: acrylic", "level": 4 },
+        { "name": "Photography", "level": 5 },
+        { "name": "Jewelry making", "level": 3 }
+      ]
+    },
+    {
+      "id": "programming",
+      "title": "Programming",
+      "label": "Languages",
+      "items": [
+        { "name": "Python", "level": 9 },
+        { "name": "SQL", "level": 9 },
+        { "name": "React", "level": 9 },
+        { "name": "JavaScript", "level": 7 },
+        { "name": "HTML", "level": 8 },
+        { "name": "CSS", "level": 8 },
+        { "name": "R", "level": 6 },
+        { "name": "Java", "level": 4 },
+        { "name": "C++", "level": 3 },
+        { "name": "Perl", "level": 3 },
+        { "name": "C#", "level": 2 },
+        { "name": "VBA", "level": 2 }
+      ]
+    },
+    {
+      "id": "languages",
+      "title": "Languages",
+      "label": "Languages",
+      "items": [
+        { "name": "English", "level": 10 },
+        { "name": "ASL (American Sign Language)", "level": 8 },
+        { "name": "Spanish", "level": 6 },
+        { "name": "Hebrew", "level": 4 },
+        { "name": "French", "level": 2 },
+        { "name": "Polish", "level": 3 },
+        { "name": "Japanese", "level": 2 }
+      ]
+    }
+  ],
+  "cubes": {
+    "id": "rubiks-cube",
+    "title": "Rubik's Cube",
+    "rows": [
+      { "cube": "3x3", "variety": "Normal", "best": "00:47.15" },
+      { "cube": "3x3", "variety": "Blindfolded (tactile edition)", "best": "TBD" },
+      { "cube": "3x3", "variety": "Mirror cube", "best": "TBD" }
+    ]
+  }
+}

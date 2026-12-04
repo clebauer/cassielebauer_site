@@ -50,6 +50,5 @@
 
 .home {
   --photo-width: clamp(110px, 18vw, 190px);
-  position: relative;
-  padding-right: calc(var(--photo-width) + 1.5rem);
+  display: flow-root;
 }

@@ -11,6 +11,7 @@ import Resume from 'pages/ResumePage'
 import Everything from 'pages/EverythingPage'
 import MiniAppPage from 'pages/MiniAppPage'
 import MiniApps from 'pages/MiniAppsPage'
+import Metadata from 'pages/MetadataPage'
 
 import ResumePrint from 'features/resume/ResumePrint'
 import './App.css'
@@ -32,7 +33,8 @@ const routes = [
   { path: '/resume', component: <Resume />, name: 'Resume' },
   { path: '/everything', component: <Everything />, name: 'Everything' },
   { path: '/miniapps', component: <MiniApps />, name: 'MiniApps' },
-  { path: '/resume/print', component: <ResumePrint />, name: 'ResumePrint' }
+  { path: '/resume/print', component: <ResumePrint />, name: 'ResumePrint' },
+  { path: '/me-tadata', component: <Metadata />, name: 'Me-tadata' },
 ]
 
 // moves focus to the page heading on route change and sets the tab title

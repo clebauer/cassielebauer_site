@@ -5,6 +5,7 @@ export const pages = [
   { id: "resume", label: "resume", to: "/resume", icon: "resume" },
   { id: "miniapps", label: "mini apps", to: "/miniapps", icon: "code" },
   { id: "everything", label: "everything", to: "/everything", icon: "chest" },
+  { id: "metadata", label: "me-tadata", to: "/me-tadata", icon: "star" },
 ];
 
 //     { id: "about", label: "about me", to: "/" },

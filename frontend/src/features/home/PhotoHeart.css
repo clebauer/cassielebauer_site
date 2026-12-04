@@ -1,18 +1,15 @@
 /* the portrait on the home page + its heart. replaces the old .home-photo rules in Home.css
    (the img is now .heart-photo, so those old rules do nothing and can be deleted). */
 
-/* keep the text clear of the photo at every screen size
-   (doubled class so this wins over any older mobile rules in Home.css) */
-.home.home {
-  --photo-width: clamp(110px, 18vw, 190px);
-  padding-right: calc(var(--photo-width) + 1.5rem);
-}
+/* needs .home { --photo-width: clamp(110px, 18vw, 190px); display: flow-root; } in Home.css (no padding-right) */
 
 .home-photo-wrap {
-  position: absolute;
-  right: 1rem;
-  top: 15px;
+  /* floated, so only the lines beside the photo get narrower; below it, text is full width */
+  float: right;
+  position: relative;
+  z-index: 1; /* above the list items, whose boxes run underneath the photo */
   width: var(--photo-width);
+  margin: 15px 1rem 2.25rem 1.25rem; /* extra bottom room for the heart badge */
   rotate: 4deg;
 }
 
