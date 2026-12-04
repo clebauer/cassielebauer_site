@@ -22,15 +22,6 @@
   touch-action: manipulation; /* double-tap shouldn't zoom the page */
 }
 
-@media (max-width: 1000px) {
-  .home-photo-wrap {
-    position: relative;
-    width: 200px;
-    margin: 1.5rem auto 1.75rem;
-    rotate: none;
-  }
-}
-
 /* ---------- the little "♥ 128" pill under the photo ---------- */
 
 .heart-badge {
