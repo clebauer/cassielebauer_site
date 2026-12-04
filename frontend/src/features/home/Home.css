@@ -53,11 +53,3 @@
   position: relative;
   padding-right: calc(var(--photo-width) + 1.5rem);
 }
-
-@media (max-width: 1000px) {
-  .home {
-    padding-right: 0;
-  }
-
-}
-
