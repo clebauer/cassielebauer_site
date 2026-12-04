@@ -26,7 +26,16 @@ export default function PhotoHeart({ src, alt }) {
   });
   const last = useRef({ t: 0, x: 0, y: 0 });
   const pending = useRef(false);
+  const [again, setAgain] = useState(false); // shows "you already sent a heart"
+  const againTimer = useRef(0);
 
+  useEffect(() => () => clearTimeout(againTimer.current), []);
+
+  const remind = () => {
+    setAgain(true);
+    clearTimeout(againTimer.current);
+    againTimer.current = setTimeout(() => setAgain(false), 2500);
+  };
   useEffect(() => {
     fetch("/api/hearts")
       .then((r) => (r.ok ? r.json() : Promise.reject()))
@@ -47,7 +56,8 @@ export default function PhotoHeart({ src, alt }) {
     ]);
 
   async function send(x, y) {
-    if (sent || pending.current) return; // one heart per person
+    if (sent) return remind(); // already hearted: say so instead of doing nothing
+    if (pending.current) return;
     pending.current = true;
     pop(x, y);
     try {
@@ -102,6 +112,7 @@ export default function PhotoHeart({ src, alt }) {
         type="button"
         className="heart-badge"
         data-sent={sent}
+        data-again={again}
         aria-pressed={sent}
         onClick={onButton}
         title={sent ? "you sent a heart" : "double-click the photo, or press this, to send a heart"}
@@ -118,7 +129,15 @@ export default function PhotoHeart({ src, alt }) {
         </span>
       </button>
 
-      <span className="visually-hidden" role="status">{note}</span>
+      {again && (
+        <span className="heart-toast" aria-hidden="true">
+          you already sent a heart c:
+        </span>
+      )}
+
+      <span className="visually-hidden" role="status">
+        {again ? "you already sent a heart" : note}
+      </span>
 
       {/* the floating hearts live on <body>, because the photo is rotated */}
       {createPortal(
