@@ -303,13 +303,19 @@
         "creative",
         "leadership"
       ],
+      "side": "personal",
       "starred": true,
       "reviewed": true,
       "image": {
         "src": "/images/everything/default.jpg",
         "alt": ""
       },
-      "links": []
+      "links": [
+        {
+          "label": "alterknitive",
+          "url": "https://alterknitive.org"
+        }
+      ]
     },
     {
       "title": "Founder, AccessIndeed",
@@ -322,13 +328,19 @@
         "tech",
         "indeed"
       ],
+      "side": "professional",
       "starred": true,
       "reviewed": true,
       "image": {
         "src": "/images/everything/default.jpg",
         "alt": ""
       },
-      "links": []
+      "links": [
+        {
+          "label": "youtube",
+          "url": "https://www.youtube.com/watch?v=-Y8SEvOPOnw"
+        }
+      ]
     },
     {
       "title": "President, Pi Mu Epsilon",
@@ -339,13 +351,19 @@
         "leadership",
         "college"
       ],
+      "side": "personal",
       "starred": false,
       "reviewed": true,
       "image": {
         "src": "/images/everything/default.jpg",
         "alt": ""
       },
-      "links": []
+      "links": [
+        {
+          "label": "pme",
+          "url": "https://pme-math.org/"
+        }
+      ]
     },
     {
       "title": "president, 'SPEAK' club",
